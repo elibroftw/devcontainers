@@ -19,6 +19,7 @@ RUN dnf install -y epel-release && \
     caddy \
     procps \
     dnf-plugins-core \
+    openssh-askpass \
     git \
     infisical \
     ripgrep
